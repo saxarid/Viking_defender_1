@@ -22,7 +22,7 @@ public class WalkBase : MonoBehaviour
 
     void FixedUpdate()
     {
-        //rb.linearVelocity = moveInput * moveSpeed;
-        rb.MovePosition(rb.position + moveInput * moveSpeed * Time.fixedDeltaTime);
+        rb.linearVelocity = moveInput * moveSpeed;
+
     }
 }
