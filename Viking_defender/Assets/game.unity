@@ -455,7 +455,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b04a512960faca459673505d6a146c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WalkBase
-  speed: 5
+  moveSpeed: 5
 --- !u!50 &1700523360
 Rigidbody2D:
   serializedVersion: 5
@@ -509,10 +509,10 @@ MonoBehaviour:
       m_Calls: []
   m_ActionEvents: []
   m_NeverAutoSwitchControlSchemes: 0
-  m_DefaultControlScheme: Keyboard&Mouse
-  m_DefaultActionMap: 
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: PlayerMove
   m_SplitScreenIndex: -1
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1584289590}
 --- !u!1 &1884334977
 GameObject:
   m_ObjectHideFlags: 0
