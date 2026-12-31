@@ -1,9 +1,10 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(Rigidbody2D), typeof(PlayerInput))]
 public class WalkBase : MonoBehaviour
 {
-    public float speed = 5f;
+    public float moveSpeed = 5f;
 
     private Rigidbody2D rb;
     private Vector2 moveInput;
@@ -12,20 +13,15 @@ public class WalkBase : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
     }
-    void Start()
+
+    // Вызывается автоматически компонентом Player Input при нажатии клавиш действия "Move"
+    public void OnMove(InputValue value)
     {
-        Debug.Log("ЗапустилСкрипт");
+        moveInput = value.Get<Vector2>();
     }
 
-    // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
-        moveInput.x = Input.GetAxisRaw("Horizontal");
-        moveInput.y = Input.GetAxisRaw("Vertical");
-        moveInput.Normalize();
-    }
-    private void FixedUpdate()
-    {
-        rb.linearVelocity = moveInput * speed;
+        rb.linearVelocity = moveInput * moveSpeed;
     }
 }
