@@ -1,0 +1,1502 @@
+fileFormatVersion: 2
+guid: 93db5f975da83ca4e91f4b7e656ca9dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5296070483098935788
+    second: fence2_0
+  - first:
+      213: -2271844479395732216
+    second: fence2_1
+  - first:
+      213: -5745210231401118227
+    second: fence2_2
+  - first:
+      213: 8707425892582358576
+    second: fence2_3
+  - first:
+      213: -2491702061033813526
+    second: fence2_4
+  - first:
+      213: -1971840865943542340
+    second: fence2_5
+  - first:
+      213: -8280181041111641035
+    second: fence2_6
+  - first:
+      213: 2575381738976885034
+    second: fence2_7
+  - first:
+      213: 4827731904103445750
+    second: fence2_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fence2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -2, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ed47594f39086b0800000000000000
+      internalID: -5296070483098935788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8056fa49b79c870e0800000000000000
+      internalID: -2271844479395732216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: de58565ebb9e440b0800000000000000
+      internalID: -5745210231401118227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ef86327bdf6d870800000000000000
+      internalID: 8707425892582358576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_4
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae988f55d22bb6dd0800000000000000
+      internalID: -2491702061033813526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb526dffd2d92a4e0800000000000000
+      internalID: -1971840865943542340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534dd90a633e61d80800000000000000
+      internalID: -8280181041111641035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29beb0fb089db320800000000000000
+      internalID: 2575381738976885034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4f7ee969c8ff240800000000000000
+      internalID: 4827731904103445750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_9
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d8157ce8f16e44990b470de6d0253a
+      internalID: -253556480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -2, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06779f73f84ad7f43a701685db1928d9
+      internalID: 1265701693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5593bd9bd3b94b4caa032612ccc06f2
+      internalID: 1881599673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f158b9417ed5024da82558e1c5c3f56
+      internalID: -1652423770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_13
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a3dd1ae7c4743458dfb8e56b68a27c
+      internalID: -100562031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb5564c04e519842a2afb103dfbd2dc
+      internalID: 1638491645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa60ca47a598d34b9fd5fbcf023fedc
+      internalID: 1717838019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90eebc6cbcce8404eac669720ca89d19
+      internalID: 2014486312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_17
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a28dd19f9e4a154698956cd8d28f2c1
+      internalID: -1761769251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60456754dd069374f9cdb7329c61e60e
+      internalID: 433080193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c48f370b76dc0468a5184f5d693d44
+      internalID: -1295036066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491b41cd9b8679d40bbc545f7f6c2b5d
+      internalID: 1916151906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_21
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f5031f031bb88349ad763084849674e
+      internalID: -201717142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 273c92a2399ee6c4dbad548251c9e701
+      internalID: 1050878797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483f023dc01784542b41ae248a55f0c0
+      internalID: 1513288778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7501a933c49e0054cb50f196ab626617
+      internalID: -1262225247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_25
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc4d08b6e67b75f47924ec0ea686296a
+      internalID: 684710508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072792a3574299946b5b328af64f1e27
+      internalID: 1157265956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02524eb47dfbf8c438912f11915c77ff
+      internalID: 945946993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33110ec1116210940b4286470d3b6cab
+      internalID: 795205430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: d226e357eb8e2cd45bb6fe2aebc2614f
+      internalID: 217523352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_30
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 270845c8697460042bd7a8037135ce3e
+      internalID: -284225135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_31
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93e93333c0c43814482e8f6d490cd182
+      internalID: 507237129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: d155d203145bbae4f97ace4c7ab7afa3
+      internalID: 1515083068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4eaaa7169a427647bb53099e0b6ad75
+      internalID: 1412260479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_34
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: -1.9941101, y: -6}
+        - {x: -2, y: -8}
+        - {x: 2, y: -8}
+        - {x: 2, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: -5}
+        - {x: 8, y: -5}
+        - {x: 8, y: -2}
+        - {x: 3, y: -2}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f694a1b7607a05a4981c6a1d96a1259f
+      internalID: 81375137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence2_35
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -2}
+        - {x: -8, y: -2}
+        - {x: -8, y: -5}
+        - {x: -3, y: -5}
+        - {x: -3, y: -6}
+        - {x: 3, y: -6}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: 8}
+        - {x: -2, y: 8}
+        - {x: -2, y: 0}
+        - {x: -3, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36b94402bd992494b936fa6d28f35cf8
+      internalID: 677262025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bb8e0732872b2c8439a6f597416fc44a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      fence2_0: -5296070483098935788
+      fence2_1: -2271844479395732216
+      fence2_10: 1265701693
+      fence2_11: 1881599673
+      fence2_12: -1652423770
+      fence2_13: -100562031
+      fence2_14: 1638491645
+      fence2_15: 1717838019
+      fence2_16: 2014486312
+      fence2_17: -1761769251
+      fence2_18: 433080193
+      fence2_19: -1295036066
+      fence2_2: -5745210231401118227
+      fence2_20: 1916151906
+      fence2_21: -201717142
+      fence2_22: 1050878797
+      fence2_23: 1513288778
+      fence2_24: -1262225247
+      fence2_25: 684710508
+      fence2_26: 1157265956
+      fence2_27: 945946993
+      fence2_28: 795205430
+      fence2_29: 217523352
+      fence2_3: 8707425892582358576
+      fence2_30: -284225135
+      fence2_31: 507237129
+      fence2_32: 1515083068
+      fence2_33: 1412260479
+      fence2_34: 81375137
+      fence2_35: 677262025
+      fence2_4: -2491702061033813526
+      fence2_5: -1971840865943542340
+      fence2_6: -8280181041111641035
+      fence2_7: 2575381738976885034
+      fence2_8: 4827731904103445750
+      fence2_9: -253556480
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
